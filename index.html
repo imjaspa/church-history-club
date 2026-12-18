@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Church History Club</title>
+<meta name="claude:search" content="A simple one-page website for a college church history club, with a painted dusk landscape of a stone church, warm off-white pages and brick-red and black bands. It says who the club is and what it believes, lists upcoming meetings, introduces the officers and gives meeting details. Written from a Reformed, Presbyterian perspective.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f4f0e9;--bg2:#ebe5da;--ink:#1d1a18;--mut:#6d655e;--line:#ddd5c8;--red:#983b37;--terra:#d4735b;--blk:#171514}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(40px,6vw,76px);font-weight:400}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:26px}
+p{margin:0 0 1em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.band{padding:clamp(48px,7vw,96px) max(4vw,16px)}
+.in{max-width:1080px;margin:0 auto}
+.ey{display:block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+.mut{color:var(--mut)}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;background:var(--red);color:#fff}
+.pill.l{background:var(--bg);color:var(--red)}
+
+header{border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:12px max(4vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;white-space:nowrap;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:26px}
+nav>a:not(.brand):not(.pill){text-decoration:none;font-size:15px;padding:12px 8px}
+@media(max-width:700px){nav>a:not(.brand):not(.pill){display:none}}
+
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;color:#f6efe5;overflow:hidden;background:#2a2430}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;width:100%}
+.hero .ey{color:#e9dccb}
+.hero h1{max-width:13ch}
+.hero p{max-width:54ch;color:#e6dccf;font-size:18px}
+
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+blockquote{margin:0 0 20px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:24px;line-height:1.3;color:var(--red)}
+blockquote b{display:block;font:600 13px Inter,sans-serif;color:var(--mut);margin-top:6px}
+
+.alt{background:var(--bg2)}
+.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.list .d{text-align:center;font-family:"Cormorant Garamond",serif;line-height:1;color:var(--red)}
+.list .d b{display:block;font-size:34px;font-weight:500}
+.list .d small{font:600 12px Inter,sans-serif;text-transform:uppercase}
+.list h3{font-size:22px;margin:0}
+.list p{margin:0;font-size:15px;color:var(--mut)}
+.empty{padding:24px;border:1px dashed #c9bfae;border-radius:8px;color:var(--mut)}
+
+.offs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
+.off{text-align:center;padding:28px 16px;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+.off svg{width:88px;height:88px;margin-bottom:10px}
+.off h3{margin:0}
+.off .ey{margin:6px 0 0}
+
+.dark{background:var(--blk);color:#efe8de}
+.dark .ey{color:var(--terra)}
+.dark p{color:#bdb3a6}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 24px;margin:0;padding:24px;border:1px solid #3a3431;border-radius:8px}
+dt{color:var(--terra);font-weight:600;font-size:14px}
+dd{margin:0}
+footer{text-align:center;padding:28px 16px;font-size:14px;color:var(--mut)}
+footer i{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--red);display:block}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#top">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3c-1 5 4 7 4 13 2-2 2-4 1-7 5 5 7 12 3 18-2 3-5 5-8 5s-6-2-8-5c-3-5-1-10 3-13-1 4 1 6 2 6-2-6 0-12 3-17z" fill="none" stroke="#983b37" stroke-width="2" stroke-linejoin="round"/><path d="M20 38V27M20 31l-5-4M20 30l5-5" stroke="#983b37" stroke-width="2" stroke-linecap="round"/></svg>
+      Church History Club
+    </a>
+    <a href="#about">About</a>
+    <a href="#meetings">Meetings</a>
+    <a href="#officers">Officers</a>
+    <a class="pill" href="#join">Join us</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2a44"/><stop offset=".45" stop-color="#7a5a6a"/><stop offset=".72" stop-color="#d9946a"/><stop offset="1" stop-color="#f0c38a"/></linearGradient>
+      <radialGradient id="sun" cx="1120" cy="560" r="420" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe3a8"/><stop offset=".25" stop-color="#f6b878" stop-opacity=".7"/><stop offset="1" stop-color="#f6b878" stop-opacity="0"/></radialGradient>
+      <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7e5a4c"/><stop offset="1" stop-color="#b98a6a"/></linearGradient>
+      <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#141018" stop-opacity=".94"/><stop offset=".45" stop-color="#141018" stop-opacity=".62"/><stop offset=".8" stop-color="#141018" stop-opacity=".08"/><stop offset="1" stop-color="#141018" stop-opacity="0"/></linearGradient>
+      <linearGradient id="bt" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#141018" stop-opacity="0"/><stop offset="1" stop-color="#141018" stop-opacity=".75"/></linearGradient>
+    </defs>
+    <rect width="1600" height="900" fill="url(#sk)"/>
+    <circle cx="1120" cy="560" r="420" fill="url(#sun)"/>
+    <circle cx="1120" cy="560" r="54" fill="#fff1cf"/>
+    <g fill="#f3e2d0" opacity=".5"><path d="M180 210q120-30 260 0 70 14 150 0-90 30-200 26-120-4-210-26z"/><path d="M820 150q140-24 280 6-120 12-280-6z"/><path d="M1240 260q110-20 230 4-110 10-230-4z"/></g>
+    <path d="M0 600Q200 520 420 560T860 540T1280 520T1600 540V900H0Z" fill="#9a7a86" opacity=".75"/>
+    <path d="M0 650Q260 580 520 620T1000 600T1600 610V900H0Z" fill="#6e5466"/>
+    <!-- church on the hill -->
+    <path d="M760 720Q980 600 1280 640T1600 660V900H700Z" fill="#4a3444"/>
+    <g transform="translate(1180 470)">
+      <path d="M0 160V70L70 20L140 70V160Z" fill="url(#wall)"/>
+      <path d="M0 70L70 20L140 70" fill="none" stroke="#3a2630" stroke-width="6"/>
+      <path d="M-8 72L70 14L148 72" fill="none" stroke="#5a3a3a" stroke-width="10" stroke-linejoin="round"/>
+      <path d="M140 160V95H250V160Z" fill="#9a7058"/>
+      <path d="M134 98L250 98L250 84L140 84Z" fill="#5a3a3a"/>
+      <path d="M-50 160V-10H0V160Z" fill="#a67c62"/>
+      <path d="M-58-8L-25-58L8-8Z" fill="#5a3a3a"/>
+      <path d="M-25-58V-84M-35-74H-15" stroke="#3a2630" stroke-width="4"/>
+      <path d="M-36 30a11 11 0 0 1 22 0V56H-36Z" fill="#ffcf7a"/>
+      <path d="M58 100a12 12 0 0 1 24 0V140H58Z" fill="#ffcf7a"/>
+      <circle cx="70" cy="62" r="11" fill="#ffd98e"/>
+      <path d="M170 112a9 9 0 0 1 18 0V134H170Z M206 112a9 9 0 0 1 18 0V134H206Z" fill="#ffcf7a"/>
+    </g>
+    <!-- cypresses -->
+    <g fill="#2a1f28">
+      <path d="M1110 640c-14-60-12-150 8-210 20 60 22 150 8 210z"/>
+      <path d="M1450 650c-12-50-10-120 6-170 18 50 18 120 6 170z"/>
+      <path d="M1500 660c-10-40-8-100 5-140 14 40 14 100 5 140z"/>
+    </g>
+    <path d="M0 760Q300 700 620 740T1600 760V900H0Z" fill="#2f2230"/>
+    <path d="M520 900Q700 820 900 790Q980 780 1060 790Q900 820 760 900Z" fill="#c69a74" opacity=".55"/>
+    <!-- olive branch foreground -->
+    <g fill="none" stroke="#1a1218" stroke-width="10" stroke-linecap="round"><path d="M1600 120Q1460 160 1380 240T1250 330"/><path d="M1460 170Q1430 110 1350 90"/></g>
+    <g fill="#24302a"><ellipse cx="1300" cy="310" rx="34" ry="9" transform="rotate(-30 1300 310)"/><ellipse cx="1350" cy="260" rx="36" ry="9" transform="rotate(20 1350 260)"/><ellipse cx="1410" cy="210" rx="34" ry="9" transform="rotate(-20 1410 210)"/><ellipse cx="1360" cy="96" rx="32" ry="8" transform="rotate(10 1360 96)"/><ellipse cx="1500" cy="150" rx="36" ry="9" transform="rotate(30 1500 150)"/><ellipse cx="1420" cy="130" rx="30" ry="8" transform="rotate(-40 1420 130)"/><ellipse cx="1550" cy="120" rx="34" ry="9" transform="rotate(-15 1550 120)"/></g>
+    <rect width="1600" height="900" fill="url(#sh)"/>
+    <rect width="1600" height="900" fill="url(#bt)"/>
+  </svg>
+
+  <div class="in">
+    <span class="ey">GCU Church History Club</span>
+    <h1>Two thousand years of Christ building his church</h1>
+    <p>We read the story of the church, from its martyrs and councils to the reformers and missionaries, in their own words.</p>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="in two">
+    <div>
+      <span class="ey">About</span>
+      <h2>Reading the church’s story together</h2>
+      <p>Each week we hear a short talk, read a primary source and spend an hour in conversation. Every student is welcome, whatever your church.</p>
+      <p class="mut">The club is led by Presbyterians who hold to the Westminster Confession of Faith. We weigh every council and tradition by Scripture, believe God governs all of history, and tell the story honestly, failures included, because the church is precious but fallible (WCF 1.10, 5.1, 31.4).</p>
+    </div>
+    <div>
+      <blockquote>“I will build my church; and the gates of hell shall not prevail against it.”<b>Matthew 16:18</b></blockquote>
+      <blockquote>“Remember the days of old, consider the years of many generations.”<b>Deuteronomy 32:7</b></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="meetings">
+  <div class="in">
+    <span class="ey">Meetings</span>
+    <h2>This semester</h2>
+    <ul class="list" id="list"></ul>
+  </div>
+</section>
+
+<section class="band" id="officers">
+  <div class="in">
+    <span class="ey">Officers</span>
+    <h2>Who leads the club</h2>
+    <div class="offs" id="offs"></div>
+  </div>
+</section>
+
+<section class="band dark" id="join">
+  <div class="in two">
+    <div>
+      <span class="ey">Join us</span>
+      <h2>Come any Thursday</h2>
+      <p>No sign-up needed. Readings are provided; read ahead if you can, and come anyway if you can’t.</p>
+    </div>
+    <dl>
+      <dt>When</dt><dd>Thursdays, 7–8:30 pm</dd>
+      <dt>Where</dt><dd>Student Union, Room 214</dd>
+      <dt>Contact</dt><dd>churchhistory@university.edu</dd>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <i>Soli Deo Gloria</i>
+  Church History Club · a student organization
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* Meetings: add one line per meeting, in date order.
+   Template (copy it into the list below and remove the comment marks):
+   {mon:'Jan', day:'21', title:'Martyrs of the early church', note:'Reading: The Martyrdom of Polycarp'},
+*/
+const meetings=[
+];
+
+const officers=[
+ ['Julian Taracena','President','#983b37'],
+ ['Caleb Nakhla','Vice President','#1f3a8a'],
+ ['Jules Dahlgren','Secretary and Treasurer','#5a4a1a']
+];
+
+document.getElementById('list').outerHTML=meetings.length
+ ?`<ul class="list">${meetings.map(m=>`<li><div class="d"><small>${esc(m.mon)}</small><b>${esc(m.day)}</b></div><div><h3>${esc(m.title)}</h3><p>${esc(m.note)}</p></div></li>`).join('')}</ul>`
+ :'<p class="empty">This semester’s schedule is coming soon. Until then, come any Thursday evening.</p>';
+
+document.getElementById('offs').innerHTML=officers.map(([n,r,c])=>`<article class="off"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="${c}"/><circle cx="60" cy="60" r="50" fill="none" stroke="#e2c27a" stroke-width="1.4"/><text x="60" y="73" text-anchor="middle" font-family="Cormorant Garamond,serif" font-weight="500" font-size="40" fill="#ecd39a">${esc(n.split(' ').map(w=>w[0]).join(''))}</text></svg><h3>${esc(n)}</h3><span class="ey">${esc(r)}</span></article>`).join('');
+}
+</script>
+</body>
+</html>
